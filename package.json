@@ -14,6 +14,7 @@
     "prepare": "husky"
   },
   "dependencies": {
+    "@migpovrap/fox-ui": "^1.4.1",
     "eslint-plugin-validate-filename": "^1.2.0",
     "hamburger-react": "^2.5.2",
     "next": "16.5.3",
