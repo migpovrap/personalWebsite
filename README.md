@@ -3,8 +3,7 @@
 A modern, responsive portfolio website showcasing my projects and experience, made in React.
 
 ## Features
-- Modern GUI interface with TailwindCSS
-- Dynamic GitHub projects section using pinned repositories
+- Modern UI built with fox-ui and CSS modules
 - Responsive education and experience sections
 - Dark mode aesthetic
 
@@ -12,11 +11,6 @@ A modern, responsive portfolio website showcasing my projects and experience, ma
 - NextJS
 - React
 - TypeScript
-- GitHub API integration via berrysauce/pinned
-
-## Credits
-- GitHub pinned projects API: [berrysauce/pinned](https://github.com/berrysauce/pinned)
-- Icons: Font Awesome
 
 ## License
 All rights reserved © Miguel Raposo
