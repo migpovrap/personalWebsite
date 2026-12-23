@@ -9,7 +9,7 @@ import '@/styles/globals.css';
 export const metadata: Metadata = {
   title: 'Miguel Raposo',
   description: 'My Personal Portfolio!',
-  icons: "/fox_icon.svg",
+  icons: "/fox_icon.png",
 }
 
 export default function Layout({ children }: { children: ReactNode }) {

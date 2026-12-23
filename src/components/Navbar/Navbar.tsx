@@ -2,10 +2,10 @@
 
 import NavItem from './NavItem';
 import styles from '@/styles/components/Navbar.module.css';
-import { GiFox } from 'react-icons/gi';
 import { ThemeToggle } from './ThemeToggle';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { usePathname } from 'next/navigation';
+import Image from 'next/image';
 import { Divide as Hamburger } from 'hamburger-react'
 
 function Navbar() {
@@ -63,7 +63,7 @@ function Navbar() {
   return (
     <header className={`${styles.header} ${menuOpen ? styles.menuOpen : ''}`}>
       <nav className={styles.nav}>
-        <GiFox className={styles.navIcon} />
+        <Image src="/fox_icon.png" alt="Fox icon" className={styles.navIcon} width={32} height={32} />
 
         {!isMobile ? (
             <div className={styles.navLinks}>

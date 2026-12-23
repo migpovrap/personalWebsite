@@ -1,22 +1,167 @@
 [
   {
-    "name": "personalWebsite",
-    "git_name": "migpovrap/personalWebsite",
-    "description": "Personal portfolio website built with Next.js and deployed as a static site on Cloudflare Workers.",
-    "stargazers_count": 0,
-    "language": "TypeScript",
-    "url": "https://github.com/migpovrap/personalWebsite",
-    "homepage_url": "https://miguelraposo.net",
-    "tags": ["nextjs", "react", "typescript", "portfolio"]
-  },
-  {
     "name": "fox-ui",
     "git_name": "migpovrap/fox-ui",
-    "description": "Standalone, domain-agnostic React 19 UI component library built with CSS Modules and CSS custom properties.",
+    "description": "React 19 UI library built with CSS Modules custom properties",
     "stargazers_count": 0,
     "language": "TypeScript",
     "url": "https://github.com/migpovrap/fox-ui",
-    "homepage_url": "https://fox-ui.miguelraposo.net",
-    "tags": ["react", "ui-library", "css-modules", "typescript"]
+    "homepage_url": "https://fox-ui.miguelraposo.net/",
+    "tags": [
+      "component-library",
+      "react19",
+      "uilibrary"
+    ]
+  },
+  {
+    "name": "neiist-website",
+    "git_name": "neiist-dev/neiist-website",
+    "description": "A website where you can keep up to date with NEIIST. A platform to help students find the right Master's thesis. A place for NEIIST's members to get involved with the association.",
+    "stargazers_count": 16,
+    "language": "TypeScript",
+    "url": "https://github.com/neiist-dev/neiist-website",
+    "homepage_url": "https://neiist.tecnico.ulisboa.pt",
+    "tags": [
+      "nextjs"
+    ]
+  },
+  {
+    "name": "vet-hotel",
+    "git_name": "inesiscosta/vet-hotel",
+    "description": "A text-based Veterinary Hotel Management System written in Java for our Object-Oriented Programming class.",
+    "stargazers_count": 2,
+    "language": "Java",
+    "url": "https://github.com/inesiscosta/vet-hotel",
+    "homepage_url": "",
+    "tags": [
+      "cli",
+      "java",
+      "management-system",
+      "object-oriented-programming"
+    ]
+  },
+  {
+    "name": "auto-bracket",
+    "git_name": "inesiscosta/auto-bracket",
+    "description": "Algorithm to determine the correct parenthesization of a sequence of binary operations over integers, given an operator table.",
+    "stargazers_count": 2,
+    "language": "C++",
+    "url": "https://github.com/inesiscosta/auto-bracket",
+    "homepage_url": "",
+    "tags": [
+      "algorithms",
+      "cpp",
+      "dynamic-programming",
+      "matrix-chain-multiplication",
+      "parenthesization"
+    ]
+  },
+  {
+    "name": "KeyValueStore",
+    "git_name": "migpovrap/KeyValueStore",
+    "description": "Key Value Store developed for our Operating Systems class.",
+    "stargazers_count": 1,
+    "language": "C",
+    "url": "https://github.com/migpovrap/KeyValueStore",
+    "homepage_url": "",
+    "tags": [
+      "c",
+      "multithreading",
+      "operating-systems",
+      "posix"
+    ]
+  },
+  {
+    "name": "ParkingManagementSystem",
+    "git_name": "migpovrap/ParkingManagementSystem",
+    "description": "Parking Management System made in C for my Introduction to Algorithms and Data Structures class",
+    "stargazers_count": 1,
+    "language": "C",
+    "url": "https://github.com/migpovrap/ParkingManagementSystem",
+    "homepage_url": "",
+    "tags": [
+      "c",
+      "data-structures",
+      "ist"
+    ]
+  },
+  {
+    "name": "dotfiles",
+    "git_name": "migpovrap/dotfiles",
+    "description": "Configuration files for my mac managed using Chezmoi.",
+    "stargazers_count": 1,
+    "language": "Lua",
+    "url": "https://github.com/migpovrap/dotfiles",
+    "homepage_url": "https://chezmoi.io",
+    "tags": [
+      "1password",
+      "brewfile",
+      "chezmoi",
+      "dotfiles-macos"
+    ]
+  },
+  {
+    "name": "CacheSimulator",
+    "git_name": "migpovrap/CacheSimulator",
+    "description": "Cache and TLB simulator",
+    "stargazers_count": 0,
+    "language": "C",
+    "url": "https://github.com/migpovrap/CacheSimulator",
+    "homepage_url": "",
+    "tags": []
+  },
+  {
+    "name": "NuruominoSolver",
+    "git_name": "migpovrap/NuruominoSolver",
+    "description": "AI-based solver for the NURUOMINO (LITS) puzzle. Made for our Artificial Intelligence class.",
+    "stargazers_count": 0,
+    "language": "Python",
+    "url": "https://github.com/migpovrap/NuruominoSolver",
+    "homepage_url": "",
+    "tags": [
+      "csp",
+      "lits-puzzle",
+      "numpy"
+    ]
+  },
+  {
+    "name": "QuickFire",
+    "git_name": "migpovrap/QuickFire",
+    "description": "Interactive p5.js UI prototype to minimize target selection time in dense 80-item grids for HCI performance testing.",
+    "stargazers_count": 0,
+    "language": "JavaScript",
+    "url": "https://github.com/migpovrap/QuickFire",
+    "homepage_url": "",
+    "tags": [
+      "human-computer-interaction",
+      "p5js"
+    ]
+  },
+  {
+    "name": "MetroConnectivity",
+    "git_name": "migpovrap/MetroConnectivity",
+    "description": "A metro connectivity calculator for our Algorithm Analysis and Synthesis class.",
+    "stargazers_count": 1,
+    "language": "Python",
+    "url": "https://github.com/migpovrap/MetroConnectivity",
+    "homepage_url": "",
+    "tags": [
+      "bfs",
+      "cplusplus-11",
+      "graph-theory"
+    ]
+  },
+  {
+    "name": "RiscVkmeans",
+    "git_name": "migpovrap/RiscVkmeans",
+    "description": "K-Means in Risc-V made for  the Introduction to Computer Architecture class",
+    "stargazers_count": 1,
+    "language": "Assembly",
+    "url": "https://github.com/migpovrap/RiscVkmeans",
+    "homepage_url": "",
+    "tags": [
+      "k-means",
+      "risc-v"
+    ]
   }
 ]
