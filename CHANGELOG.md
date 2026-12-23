@@ -1,5 +1,20 @@
 # Changelog
 
+## [1.1.0](https://github.com/migpovrap/personalWebsite/compare/v1.0.0...v1.1.0) (2026-12-23)
+
+
+### Features
+
+* static export no github api usage ([3cc451c](https://github.com/migpovrap/personalWebsite/commit/3cc451c48bbe9b8ab35031f7c3038c095cb12503))
+* update dependencies ([d268739](https://github.com/migpovrap/personalWebsite/commit/d268739ae8aca65cde0fe914b99a80c9d85047ec))
+* update the info and icon ([e9e53f9](https://github.com/migpovrap/personalWebsite/commit/e9e53f95177b834a42b7f518c73147e4f6831b89))
+* update wrangler ([e8eabd0](https://github.com/migpovrap/personalWebsite/commit/e8eabd0349283c75e830fb124678cba5d350f534))
+
+
+### Bug Fixes
+
+* png fox icon ([1a46a98](https://github.com/migpovrap/personalWebsite/commit/1a46a984f277791ea0c54f180e991ca9f48b76e6))
+
 ## 1.0.0 (2026-06-16)
 
 
