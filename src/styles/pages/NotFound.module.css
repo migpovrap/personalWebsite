@@ -1,0 +1,32 @@
+.page {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 2rem 1.5rem;
+  text-align: center;
+}
+
+.image {
+  max-width: 24rem;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.link {
+  color: var(--highlight);
+  font-size: 1rem;
+}
+
+.link:hover {
+  text-decoration: underline;
+}

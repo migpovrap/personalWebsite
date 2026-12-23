@@ -1,0 +1,22 @@
+[
+  {
+    "name": "personalWebsite",
+    "git_name": "migpovrap/personalWebsite",
+    "description": "Personal portfolio website built with Next.js and deployed as a static site on Cloudflare Workers.",
+    "stargazers_count": 0,
+    "language": "TypeScript",
+    "url": "https://github.com/migpovrap/personalWebsite",
+    "homepage_url": "https://miguelraposo.net",
+    "tags": ["nextjs", "react", "typescript", "portfolio"]
+  },
+  {
+    "name": "fox-ui",
+    "git_name": "migpovrap/fox-ui",
+    "description": "Standalone, domain-agnostic React 19 UI component library built with CSS Modules and CSS custom properties.",
+    "stargazers_count": 0,
+    "language": "TypeScript",
+    "url": "https://github.com/migpovrap/fox-ui",
+    "homepage_url": "https://fox-ui.miguelraposo.net",
+    "tags": ["react", "ui-library", "css-modules", "typescript"]
+  }
+]

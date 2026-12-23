@@ -48,10 +48,8 @@ export default [
   {
     ignores: [
       ".next/*",
-      ".open-next/*",
       ".wrangler/*",
       "out/*",
-      "worker-bundle/*",
       "public/*",
       "node_modules/*",
       "next-env.d.ts",
